@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shantha Kumari — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header id="site-header">
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="#home" class="nav-brand">
+        <span class="brand-dot"></span>Shantha<em>Kumari </em>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"   class="nav-link">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">☽</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main id="main-content">
+
+    <!-- HOME / HERO -->
+    <section id="home" class="section section--hero" aria-label="Hero introduction">
+      <div class="hero-bg-grid"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-text">
+            <p class="hero-eyebrow">
+              <span class="eyebrow-line"></span>Full-Stack Developer
+            </p>
+            <h1 class="hero-heading">
+              Crafting Digital<br />
+              <em>Experiences</em><br />
+              That Matter.
+            </h1>
+            <p class="hero-sub">
+              I design and build clean, performant web applications — from thoughtful interfaces to reliable backend systems. Based in New York, open worldwide.
+            </p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn--primary">View Work</a>
+              <a href="#contact"  class="btn btn--ghost">Hire Me</a>
+            </div>
+          </div>
+          <div class="hero-card-wrap">
+            <div class="hero-card">
+              <div class="hero-avatar">SK</div>
+              <div class="hero-card-info">
+                <strong>Shantha Kumari</strong>
+                <span>Junior Developer</span>
+              </div>
+              <div class="hero-status">
+                <span class="status-dot"></span> Available
+              </div>
+              <ul class="hero-stats">
+                <li><b>5+</b><span>Years Exp.</span></li>
+                <li><b>60+</b><span>Projects</span></li>
+                <li><b>30+</b><span>Clients</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll to About">
+        <span>↓</span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-label="About me">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 — About</span>
+          <h2 class="section-title">Who I Am</h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-portrait reveal">
+            <div class="portrait-frame">
+              <div class="portrait-inner">SK</div>
+              <div class="portrait-accent"></div>
+            </div>
+          </div>
+          <div class="about-content">
+            <p class="about-lead reveal">
+              I'm a full-stack developer with a passion for turning ideas into elegant digital products. I love working at the intersection of design and technology.
+            </p>
+            <p class="about-body reveal">
+              My journey started in graphic design, which gives me an eye for aesthetics that most developers lack. Over 5 years, I've shipped products used by thousands — from SaaS dashboards and e-commerce platforms to developer tools and mobile-first apps.
+            </p>
+            <p class="about-body reveal">
+              When I'm not coding, I write about web performance, contribute to open source, and occasionally teach frontend workshops at local meetups.
+            </p>
+            <div class="about-edu reveal">
+              <h3 class="subsection-title">Education</h3>
+              <div class="edu-list">
+                <div class="edu-item">
+                  <div class="edu-icon" aria-hidden="true">🎓</div>
+                  <div class="edu-detail">
+                    <strong>BCA Computer Science Applications</strong>
+                    <span>R.B.A.N.M'S FGC &nbsp;·&nbsp; 2015–2019</span>
+                  </div>
+                </div>
+                <div class="edu-item">
+                  <div class="edu-icon" aria-hidden="true">📜</div>
+                  <div class="edu-detail">
+                    <strong>AWS Certified Solutions Architect</strong>
+                    <span>Amazon Web Services &nbsp;·&nbsp; 2022</span>
+                  </div>
+                </div>
+                <div class="edu-item">
+                  <div class="edu-icon" aria-hidden="true">💡</div>
+                  <div class="edu-detail">
+                    <strong>Google UX Design Certificate</strong>
+                    <span>Coursera &nbsp;·&nbsp; 2021</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt" aria-label="Technical skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 — Skills</span>
+          <h2 class="section-title">Technical Stack</h2>
+          <p class="section-desc">Technologies I work with daily and have shipped production code in.</p>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon" aria-hidden="true">◈</div>
+            <h3 class="skill-card-title">Frontend</h3>
+            <div class="skill-bars">
+              <div class="skill-row" data-pct="96">
+                <div class="skill-label"><span>HTML5 / CSS3</span><span class="skill-num">96%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="92">
+                <div class="skill-label"><span>JavaScript ES6+</span><span class="skill-num">92%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="88">
+                <div class="skill-label"><span>React / Next.js</span><span class="skill-num">88%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="82">
+                <div class="skill-label"><span>TypeScript</span><span class="skill-num">82%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Tailwind</span>
+              <span class="skill-tag">GSAP</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Vite</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon" aria-hidden="true">⬡</div>
+            <h3 class="skill-card-title">Backend</h3>
+            <div class="skill-bars">
+              <div class="skill-row" data-pct="90">
+                <div class="skill-label"><span>Node.js / Express</span><span class="skill-num">90%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="84">
+                <div class="skill-label"><span>Python / Django</span><span class="skill-num">84%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="78">
+                <div class="skill-label"><span>PostgreSQL</span><span class="skill-num">78%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="85">
+                <div class="skill-label"><span>REST / GraphQL</span><span class="skill-num">85%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Redis</span>
+              <span class="skill-tag">JWT</span>
+              <span class="skill-tag">Prisma</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon" aria-hidden="true">⬢</div>
+            <h3 class="skill-card-title">DevOps</h3>
+            <div class="skill-bars">
+              <div class="skill-row" data-pct="93">
+                <div class="skill-label"><span>Git / GitHub</span><span class="skill-num">93%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="80">
+                <div class="skill-label"><span>AWS / Vercel</span><span class="skill-num">80%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="74">
+                <div class="skill-label"><span>Docker</span><span class="skill-num">74%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+              <div class="skill-row" data-pct="76">
+                <div class="skill-label"><span>CI/CD Pipelines</span><span class="skill-num">76%</span></div>
+                <div class="skill-track"><div class="skill-bar"></div></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Nginx</span>
+              <span class="skill-tag">Jest</span>
+              <span class="skill-tag">Cypress</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section" aria-label="Work experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 — Experience</span>
+          <h2 class="section-title">Career Timeline</h2>
+        </div>
+        <ol class="timeline" aria-label="Career timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Jan 2025 — Present</div>
+              <h3 class="timeline-role">Senior Frontend Developer</h3>
+              <div class="timeline-company">TechNova Inc. · New York, NY</div>
+              <p class="timeline-desc">Lead a team of 4 engineers on the core SaaS product. Reduced page load time by 58%, rebuilt the design system, and mentored two junior engineers to mid-level.</p>
+              <div class="timeline-chips">
+                <span class="chip">React</span><span class="chip">TypeScript</span>
+                <span class="chip">GraphQL</span><span class="chip">Figma</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Jun 2025 — Dec 2026</div>
+              <h3 class="timeline-role">Full-Stack Developer</h3>
+              <div class="timeline-company">Launchpad Studio · Remote</div>
+              <p class="timeline-desc">Built 6 full-stack MVPs for early-stage startups from scratch to deployment. Owned the full lifecycle including database design, API development, and CI/CD setup.</p>
+              <div class="timeline-chips">
+                <span class="chip">Next.js</span><span class="chip">Node.js</span>
+                <span class="chip">PostgreSQL</span><span class="chip">AWS</span>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-period">Jul 2025 — May 2026</div>
+              <h3 class="timeline-role">Frontend Developer</h3>
+              <div class="timeline-company">Pixel Labs · Brooklyn, NY</div>
+              <p class="timeline-desc">Delivered pixel-perfect interfaces for consumer-facing web apps. Contributed to a full redesign that increased engagement by 40%. Deep focus on performance and accessibility.</p>
+              <div class="timeline-chips">
+                <span class="chip">HTML/CSS</span><span class="chip">JavaScript</span>
+                <span class="chip">Vue.js</span><span class="chip">SCSS</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section--alt" aria-label="Projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 — Projects</span>
+          <h2 class="section-title">Selected Work</h2>
+          <p class="section-desc">A few highlights from my project portfolio.</p>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-visual" data-color="blue" aria-hidden="true">
+              <span class="project-icon">💬</span>
+            </div>
+            <div class="project-body">
+              <div class="project-num">01</div>
+              <h3 class="project-title">NexChat</h3>
+              <p class="project-desc">Real-time group messaging with WebSocket clustering, file sharing, and E2E encryption. Handles 10k+ concurrent connections.</p>
+              <div class="project-stack">
+                <span class="stack-tag">React</span>
+                <span class="stack-tag">Node.js</span>
+                <span class="stack-tag">Socket.io</span>
+                <span class="stack-tag">MongoDB</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="project-link">Live Demo ↗</a>
+                <a href="#" class="project-link project-link--ghost">GitHub ⌥</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual" data-color="green" aria-hidden="true">
+              <span class="project-icon">📊</span>
+            </div>
+            <div class="project-body">
+              <div class="project-num">02</div>
+              <h3 class="project-title">Finly</h3>
+              <p class="project-desc">Personal finance dashboard with Plaid integration, interactive charts, budget tracking, and smart financial goal alerts.</p>
+              <div class="project-stack">
+                <span class="stack-tag">Next.js</span>
+                <span class="stack-tag">Prisma</span>
+                <span class="stack-tag">Recharts</span>
+                <span class="stack-tag">Plaid API</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="project-link">Live Demo ↗</a>
+                <a href="#" class="project-link project-link--ghost">GitHub ⌥</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual" data-color="amber" aria-hidden="true">
+              <span class="project-icon">🛒</span>
+            </div>
+            <div class="project-body">
+              <div class="project-num">03</div>
+              <h3 class="project-title">Shopwave</h3>
+              <p class="project-desc">Headless e-commerce storefront with Stripe payments, inventory management, and an admin panel. Scores 98/100 on Lighthouse.</p>
+              <div class="project-stack">
+                <span class="stack-tag">Next.js</span>
+                <span class="stack-tag">Stripe</span>
+                <span class="stack-tag">PostgreSQL</span>
+                <span class="stack-tag">AWS S3</span>
+              </div>
+              <div class="project-actions">
+                <a href="#" class="project-link">Live Demo ↗</a>
+                <a href="#" class="project-link project-link--ghost">GitHub ⌥</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-label="Contact me">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 — Contact</span>
+          <h2 class="section-title">Let's Talk</h2>
+          <p class="section-desc">Open to freelance projects, full-time roles, and interesting collaborations.</p>
+        </div>
+        <div class="contact-layout">
+
+          <!-- Info -->
+          <aside class="contact-info reveal" aria-label="Contact details">
+            <p class="contact-blurb">
+              Have a project in mind or just want to say hello? Drop me a message — I typically respond within 24 hours.
+            </p>
+            <ul class="contact-details">
+              <li class="contact-detail-item">
+                <div class="detail-icon" aria-hidden="true">✉</div>
+                <div>
+                  <strong>Email</strong>
+                  <span>shantuzion@gmail.comdev.io</span>
+                </div>
+              </li>
+              <li class="contact-detail-item">
+                <div class="detail-icon" aria-hidden="true">📍</div>
+                <div>
+                  <strong>Location</strong>
+                  <span>Hennur cross,Bangalore, Karnataka</span>
+                </div>
+              </li>
+              <li class="contact-detail-item">
+                <div class="detail-icon" aria-hidden="true">💼</div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/Shantha Kumari</span>
+                </div>
+              </li>
+              <li class="contact-detail-item">
+                <div class="detail-icon" aria-hidden="true">🐙</div>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/Shantha Kumari</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Form -->
+          <div class="contact-form-wrap reveal" id="contactFormWrap">
+            <form class="contact-form" id="contactForm" novalidate aria-label="Send a message">
+              <h3 class="form-heading">Send a Message</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="fname" name="fname" placeholder="Adrial" autocomplete="given-name" required />
+                  <span class="field-error" id="fname-err" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="lname" name="lname" placeholder="Zion" autocomplete="family-name" required />
+                  <span class="field-error" id="lname-err" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" id="email-err" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+                <span class="field-error" id="message-err" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                Send Message →
+              </button>
+            </form>
+
+            <!-- Success State -->
+            <div class="form-success" id="formSuccess" aria-live="polite" hidden>
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <h3>Message Received!</h3>
+              <p>Thanks for reaching out. I'll get back to you within 24–48 hours.</p>
+              <button class="btn btn--ghost btn--sm" id="sendAnotherBtn">Send Another</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== ADMIN PANEL ==================== -->
+  <section id="admin" class="section section--admin" aria-label="Admin panel">
+    <div class="container">
+      <div class="admin-reveal-wrap">
+        <button class="admin-reveal-btn" id="adminRevealBtn" aria-expanded="false" aria-controls="adminPanel">
+          ⚙ Admin Panel
+        </button>
+      </div>
+
+      <div class="admin-panel" id="adminPanel" hidden>
+        <!-- Login -->
+        <div class="admin-login" id="adminLogin">
+          <div class="admin-login-header">
+            <div class="admin-lock-icon" aria-hidden="true">🔒</div>
+            <h3>Admin Login</h3>
+            <p>Enter credentials to view contact submissions.</p>
+          </div>
+          <div class="form-group">
+            <label for="adminUser">Username</label>
+            <input type="text" id="adminUser" placeholder="admin" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="adminPass">Password</label>
+            <input type="password" id="adminPass" placeholder="••••••••" autocomplete="off" />
+          </div>
+          <div class="field-error admin-login-error" id="loginErr" role="alert" aria-live="polite" hidden></div>
+          <button class="btn btn--primary btn--full" id="loginBtn">Login</button>
+          <p class="admin-hint">Demo: <code>admin</code> / <code>admin123</code></p>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="admin-dash" id="adminDash" hidden>
+          <div class="admin-dash-header">
+            <div>
+              <h3 class="admin-dash-title">Contact Submissions</h3>
+              <p class="admin-dash-sub" id="submissionCount">Loading…</p>
+            </div>
+            <button class="btn btn--ghost btn--sm" id="logoutBtn">Logout</button>
+          </div>
+          <div class="responses-list" id="responsesList" aria-label="Contact form submissions">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="site-footer" class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-dot"></span>Shantha<em>Kumari</em>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" aria-label="GitHub">GH</a>
+          <a href="#" aria-label="LinkedIn">LI</a>
+          <a href="#" aria-label="Twitter">X</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© <span id="footerYear"></span> Shantha Kumari. Built with HTML, CSS &amp; Vanilla JS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
